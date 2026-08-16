@@ -35,3 +35,11 @@ out/
 
 ### VS Code ###
 .vscode/
+
+### Node / TypeScript (vTheatre 2.0 rebuild) ###
+node_modules/
+dist/
+coverage/
+.turbo/
+*.tsbuildinfo
+pnpm-debug.log*

@@ -1,0 +1,26 @@
+{
+  "name": "@vtheatre/domain",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Screening phases, canonical authorization policies, the server-authoritative clock, and drift correction. Pure, I/O-free TypeScript — see docs/domain-model.md.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "vitest run",
+    "test:coverage": "vitest run --coverage",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "devDependencies": {
+    "@vitest/coverage-v8": "^2.1.0",
+    "typescript": "^5.6.0",
+    "vitest": "^2.1.0"
+  }
+}
